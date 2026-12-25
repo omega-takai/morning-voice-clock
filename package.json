@@ -30,17 +30,17 @@
     "ufo": "^1.6.3"
   },
   "devDependencies": {
-    "@tailwindcss/postcss": "^4",
-    "@types/node": "^20",
+    "@tailwindcss/postcss": "4.1.18",
+    "@types/node": "20.19.30",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.1.6",
     "eslint-config-prettier": "^10.1.8",
     "eslint-plugin-prettier": "^5.5.5",
-    "lefthook": "^2.1.4",
-    "prettier": "^3.8.1",
-    "tailwindcss": "^4",
-    "typescript": "^5"
+    "lefthook": "2.1.4",
+    "prettier": "3.8.1",
+    "tailwindcss": "4.1.18",
+    "typescript": "5.9.3"
   }
 }
